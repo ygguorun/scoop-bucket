@@ -1,10 +1,10 @@
 {
-    "version": "0.5",
+    "version": "0.6.0",
     "description": "Windows 输入法中英状态指示器",
     "homepage": "https://github.com/HaujetZhao/IME_Indicator",
     "license": "Unknown",
-    "url": "https://github.com/HaujetZhao/IME_Indicator/releases/download/v0.5/IME-Indicator.exe",
-    "hash": "44a8ac70e7c983315daf1bf9b0e5dab1577d8cd925f6f8dbef6041f6405ac352",
+    "url": "https://github.com/HaujetZhao/IME_Indicator/releases/download/v0.6.0/IME-Indicator.exe",
+    "hash": "7b5ba00ce1d1f78979f59cf43bd8f100d08827ad42229537f0ed741108208a51",
     "installer": {
         "script": [
             "# Generate default config.toml",
