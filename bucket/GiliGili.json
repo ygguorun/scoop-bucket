@@ -1,0 +1,19 @@
+{
+    "version": "0.1.19",
+    "description": "A third-party Bilibili desktop client built with GPUI.",
+    "homepage": "https://github.com/mengdehong/GiliGili",
+    "license": "MIT",
+    "url": "https://github.com/mengdehong/GiliGili/releases/download/v0.1.19/giligili-windows-x64.exe",
+    "hash": "8044be0ff4ed0cb9a3ad291eed4d0b9641020fae4af477e02916dda862792aaa",
+    "innosetup": true,
+    "shortcuts": [
+        [
+            "giligili.exe",
+            "GiliGili"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/mengdehong/GiliGili/releases/download/v$version/giligili-windows-x64.exe"
+    }
+}
