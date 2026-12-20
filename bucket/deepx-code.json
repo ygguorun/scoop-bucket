@@ -1,10 +1,10 @@
 {
-    "version": "0.2.114",
+    "version": "0.2.115",
     "description": "DeepSeek-native terminal coding agent with code graph, OCR, TUI, WebUI and MCP support",
     "homepage": "https://github.com/itmisx/deepx-code",
     "license": "MIT",
-    "url": "https://github.com/itmisx/deepx-code/releases/download/v0.2.114/deepx_0.2.114_windows_amd64.zip",
-    "hash": "22cbda072ed0429ef195717118a2d3fa5cfb35165c0db2984b6d819e3fc9e089",
+    "url": "https://github.com/itmisx/deepx-code/releases/download/v0.2.115/deepx_0.2.115_windows_amd64.zip",
+    "hash": "8447c5c52c2d56255dde0f2bfd9e087510ea9e3f2804846e5a079a156a164520",
     "bin": "deepx.exe",
     "checkver": "github",
     "autoupdate": {
